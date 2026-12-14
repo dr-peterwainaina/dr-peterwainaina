@@ -42,6 +42,8 @@ Small demonstration projects, created in 2026.
 | [Kubernetes Secure Configuration](https://github.com/dr-peterwainaina/k8s-secure-config) | A hardened Kubernetes deployment with a default-deny network policy and an automated policy check. |
 | [CI/CD and IaC Templates](https://github.com/dr-peterwainaina/cicd-iac-templates) | A reusable GitHub Actions workflow and a locked-down AWS CloudFormation S3 bucket. |
 | [PostgreSQL Tuning Lab](https://github.com/dr-peterwainaina/postgres-tuning-lab) | Compare a query plan before and after adding a composite index on 200,000 rows. |
+| [Observability Demo](https://github.com/dr-peterwainaina/observability-demo) | Structured logging, counters and nested trace spans using only the Python standard library. |
+| [Secure Coding Exercises](https://github.com/dr-peterwainaina/secure-coding-exercises) | Teaching exercises on SQL injection and path traversal, with solutions, tests and a marking rubric. |
 
 ## Experience
 
